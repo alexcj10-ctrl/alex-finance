@@ -39,3 +39,7 @@ next-env.d.ts
 /outputs/
 /work/
 /supabase/.temp/
+
+# Materiali di lavorazione conservati in archivio privato
+/ESORDIENTI_ANALYST_Restyling_Completo_Kit.zip
+/design-reference/
