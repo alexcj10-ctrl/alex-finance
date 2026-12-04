@@ -5165,3 +5165,10 @@ body {
     -webkit-text-fill-color: CanvasText;
   }
 }
+
+/* Accento ripreso dalla scheda prodotto di ProAnalyst Labs. */
+:root { --labs-product-accent: #4ade80; }
+.auth-screen { background: radial-gradient(ellipse at 78% 15%, rgb(74 222 128 / 17%), transparent 60%), linear-gradient(90deg, rgb(243 240 231 / 95%), rgb(243 240 231 / 88%)), url('/images/tactical/trama-carta.svg') center / 1100px auto; }
+.auth-card { box-shadow: inset 0 2px 0 rgb(74 222 128 / 65%), 0 24px 70px rgb(16 18 16 / 13%); }
+.app-header { box-shadow: inset 0 -2px 0 rgb(74 222 128 / 36%); }
+.journey-hero { box-shadow: inset 0 2px 0 var(--labs-product-accent), 0 14px 26px rgb(0 61 45 / 16%); }
