@@ -102,7 +102,7 @@ export function DashboardHome({
           />
           <div>
             <p className="section-kicker section-kicker-light">
-              Il tuo percorso
+              Quaderno tattico / Giocatore
             </p>
             <h1 id="journey-title">Il tuo percorso</h1>
             <p className="journey-mantra">
@@ -135,74 +135,6 @@ export function DashboardHome({
             </span>
           </button>
         ))}
-      </section>
-
-      <PushNotificationCard />
-
-      <section className="dashboard-section" aria-labelledby="recent-title">
-        <header className="section-heading section-heading-action">
-          <div>
-            <p className="section-kicker">Il tuo percorso</p>
-            <h2 id="recent-title">Ultime lezioni</h2>
-          </div>
-          <button type="button" className="text-link" onClick={onOpenLessons}>
-            Vedi tutte <ArrowRight className="size-4" aria-hidden="true" />
-          </button>
-        </header>
-
-        <div className="recent-lessons">
-          {recentLessons.length === 0 ? (
-            <div className="lessons-empty-state">
-              <BookOpenCheck className="size-5" aria-hidden="true" />
-              <strong>Nessuna lezione assegnata</strong>
-              <span>Il coach sta preparando il tuo prossimo allenamento.</span>
-            </div>
-          ) : null}
-          {recentLessons.map((lesson, index) => {
-            const status = getLessonStatus(lesson.id);
-            const isCompleted = status === 'completata';
-
-            return (
-              <button
-                key={lesson.id}
-                type="button"
-                className="recent-lesson"
-                data-lesson-id={lesson.id}
-                data-phase={lesson.fase}
-                data-status={status}
-                onClick={() => onOpenLesson(lesson.id)}
-              >
-                <span className="recent-lesson-media" aria-hidden="true">
-                  <span className="recent-lesson-number">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
-                  <Play className="recent-lesson-play size-4 fill-current" />
-                  <span
-                    className={
-                      isCompleted
-                        ? 'recent-check recent-check-done'
-                        : 'recent-check'
-                    }
-                  >
-                    {isCompleted ? <Check className="size-4" /> : null}
-                  </span>
-                </span>
-                <span className="recent-lesson-copy">
-                  <small>{phaseLabels[lesson.fase]}</small>
-                  <strong>{lesson.titolo}</strong>
-                  <span className="recent-lesson-description">
-                    {lesson.descrizioneBreve}
-                  </span>
-                </span>
-                <span
-                  className={`lesson-progress-label lesson-progress-${status}`}
-                >
-                  {statusLabels[status]}
-                </span>
-              </button>
-            );
-          })}
-        </div>
       </section>
 
       {missionLesson ? (
@@ -302,6 +234,74 @@ export function DashboardHome({
           </div>
         </section>
       )}
+
+      <PushNotificationCard />
+
+      <section className="dashboard-section" aria-labelledby="recent-title">
+        <header className="section-heading section-heading-action">
+          <div>
+            <p className="section-kicker">Il tuo percorso</p>
+            <h2 id="recent-title">Ultime lezioni</h2>
+          </div>
+          <button type="button" className="text-link" onClick={onOpenLessons}>
+            Vedi tutte <ArrowRight className="size-4" aria-hidden="true" />
+          </button>
+        </header>
+
+        <div className="recent-lessons">
+          {recentLessons.length === 0 ? (
+            <div className="lessons-empty-state">
+              <BookOpenCheck className="size-5" aria-hidden="true" />
+              <strong>Nessuna lezione assegnata</strong>
+              <span>Il coach sta preparando il tuo prossimo allenamento.</span>
+            </div>
+          ) : null}
+          {recentLessons.map((lesson, index) => {
+            const status = getLessonStatus(lesson.id);
+            const isCompleted = status === 'completata';
+
+            return (
+              <button
+                key={lesson.id}
+                type="button"
+                className="recent-lesson"
+                data-lesson-id={lesson.id}
+                data-phase={lesson.fase}
+                data-status={status}
+                onClick={() => onOpenLesson(lesson.id)}
+              >
+                <span className="recent-lesson-media" aria-hidden="true">
+                  <span className="recent-lesson-number">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <Play className="recent-lesson-play size-4 fill-current" />
+                  <span
+                    className={
+                      isCompleted
+                        ? 'recent-check recent-check-done'
+                        : 'recent-check'
+                    }
+                  >
+                    {isCompleted ? <Check className="size-4" /> : null}
+                  </span>
+                </span>
+                <span className="recent-lesson-copy">
+                  <small>{phaseLabels[lesson.fase]}</small>
+                  <strong>{lesson.titolo}</strong>
+                  <span className="recent-lesson-description">
+                    {lesson.descrizioneBreve}
+                  </span>
+                </span>
+                <span
+                  className={`lesson-progress-label lesson-progress-${status}`}
+                >
+                  {statusLabels[status]}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
     </div>
   );
 }

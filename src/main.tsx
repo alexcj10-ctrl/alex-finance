@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import './index.css';
+import './academy-system.css';
 import { RootApp } from './RootApp';
 import { registerPushServiceWorker } from './services/push-notifications';
 

@@ -4960,3 +4960,150 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Shared Labs visual language, scoped to the current (separate) Coach shell. */
+.coach-app {
+  --coach-paper: var(--academy-base);
+  --coach-surface: var(--academy-panel);
+  --coach-gold: #f8cb74;
+  --coach-gold-soft: #3b3226;
+  --coach-red-deep: #ff9aab;
+  --coach-paper-soft: var(--academy-panel-deep);
+  --coach-line: var(--academy-line);
+  --coach-ink: var(--academy-text);
+  --coach-muted: var(--academy-muted);
+  --coach-green: var(--academy-green);
+  --coach-green-soft: var(--academy-green-soft);
+  --coach-green-deep: #10251e;
+  --coach-red: #f88597;
+  --coach-red-soft: #3b242d;
+  --coach-heading: var(--font-sans);
+  --pm-ink: var(--academy-text);
+  --pm-green: var(--academy-green);
+  --pm-green-soft: var(--academy-green-soft);
+  --pm-red: #f88597;
+  --pm-red-soft: #3b242d;
+  --pm-gold: #f8cb74;
+  --pm-gold-soft: #3b3226;
+  color: var(--academy-text);
+  background: var(--academy-base);
+}
+.coach-app :is(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--academy-green);
+  outline-offset: 3px;
+}
+.coach-app :is(.coach-sidebar, .coach-mobile-header, .coach-mobile-navigation) {
+  background: #0c131e;
+  color: var(--academy-text);
+  border-color: var(--academy-line);
+  border-width: 1px;
+  box-shadow: none;
+}
+.coach-app .coach-sidebar::before, .coach-app .coach-page-header::after, .coach-app .coach-path-panel::after { display: none; }
+.coach-app :is(.coach-brand, .coach-brand-copy) strong { color: var(--academy-text); font-style: normal; font-size: 15px; line-height: 1.15; transform: none; }
+.coach-app :is(.coach-brand, .coach-brand-copy) strong > span { color: var(--academy-green); }
+.coach-app :is(.coach-brand-club, .coach-profile-summary small, .coach-brand-copy small, .coach-sidebar-context small) { color: var(--academy-muted); font: 600 .68rem/1.35 var(--font-sans); }
+.coach-app .coach-brand .coach-brand-mark { width: 46px; height: 46px; border-radius: 9px; }
+.coach-app .coach-brand .coach-brand-mark img { width: 36px; height: 36px; }
+.coach-app .coach-desktop-navigation { gap: 5px; }
+.coach-app .coach-desktop-navigation::before { content: 'QUADERNO TATTICO'; color: var(--academy-muted); font: 650 .67rem/1.35 var(--academy-mono); letter-spacing: .12em; }
+.coach-app .coach-navigation-link {
+  min-height: 46px; padding: 0 11px; border: 0; border-radius: 9px;
+  color: var(--academy-muted) !important; font: 670 .87rem/1.2 var(--font-sans);
+  text-transform: none; letter-spacing: 0;
+}
+.coach-app .coach-navigation-link::before { display: none; }
+.coach-app .coach-navigation-link-active { color: var(--academy-green) !important; background: var(--academy-green-soft) !important; box-shadow: none; }
+.coach-app .coach-mobile-link { min-height: 48px; color: var(--academy-muted) !important; border-radius: 8px; box-shadow: none; }
+.coach-app .coach-mobile-link-active { color: var(--academy-green) !important; background: var(--academy-green-soft); }
+.coach-app .coach-sidebar-context { border: 1px solid var(--academy-line); border-radius: 12px; background: var(--academy-panel); }
+.coach-app .coach-sidebar-context strong { color: var(--academy-text); font-style: normal; }
+.coach-app .coach-profile-summary { border-color: var(--academy-line); }
+.coach-app .coach-page-header {
+  min-height: 160px; isolation: isolate; overflow: hidden;
+  border: 1px solid var(--academy-line); border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 87% 100%, rgb(74 222 128 / 15%), transparent 57%),
+    linear-gradient(rgb(167 179 197 / 6%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(167 179 197 / 6%) 1px, transparent 1px),
+    var(--academy-panel-deep);
+  background-size: auto, 40px 40px, 40px 40px, auto;
+  box-shadow: none;
+}
+.coach-app .coach-page-header h1 {
+  max-width: none; color: var(--academy-text); text-shadow: none;
+  font: 760 clamp(31px, 5.2vw, 63px)/1.01 var(--font-sans);
+  font-style: normal; letter-spacing: -.06em; transform: none; overflow-wrap: anywhere;
+}
+.coach-app .coach-page-header .coach-eyebrow {
+  color: var(--academy-green); font: 650 .71rem/1.35 var(--academy-mono);
+  letter-spacing: .12em;
+}
+.coach-app .coach-page-header p:not(.coach-eyebrow) { color: var(--academy-muted); }
+.coach-app :is(.coach-panel, .coach-list-panel, .coach-detail-section, .coach-signup-window, .coach-pin-management, .coach-create-panel,
+  .coach-assignment-panel, .coach-lesson-video-panel, .coach-player-card, .coach-lesson-card, .coach-result-card, .coach-player-lesson,
+  .coach-empty-state, .coach-phase-group, .coach-kpi-card, .coach-result-summary-card, .coach-player-stats [data-slot='card']) {
+  border: 1px solid var(--academy-line); border-radius: 14px; background: var(--academy-panel); color: var(--academy-text); box-shadow: none;
+}
+.coach-app :is(.coach-card-stats > div, .coach-lesson-evidence-grid > div, .coach-lesson-team-summary dl > div,
+  .coach-attention-item, .coach-filter, .coach-key-points-list) {
+  border-color: var(--academy-line); border-radius: 9px; background: var(--academy-panel-deep); color: var(--academy-text); box-shadow: none;
+}
+.coach-app .coach-attention-item.coach-attention-alta { border-left-color: #f88597; background: #2a1e2a; }
+.coach-app :is(.coach-panel-header, .coach-list-toolbar, .coach-section-header) { border-color: var(--academy-line); }
+.coach-app :is(.coach-panel-header, .coach-list-toolbar, .coach-section-header)::after { display: none; }
+.coach-app :is(.coach-panel-heading [data-slot='card-title'], .coach-list-toolbar h2, .coach-section-header h2, .coach-kpi-value,
+  .coach-player-hero-identity strong, .coach-result-summary-card strong, .coach-signup-window h2, .coach-pin-management h2,
+  .coach-create-panel h2, .coach-assignment-panel h2, .coach-lesson-video-panel h2, .coach-phase-group > header strong) {
+  font-family: var(--font-sans); font-style: normal; transform: none; color: var(--academy-text);
+}
+.coach-app :is(.coach-player-card, .coach-lesson-card, .coach-result-card)::before { color: var(--academy-muted); font: 600 .7rem/1.2 var(--academy-mono); }
+.coach-app .coach-kpi-icon-ink, .coach-app .coach-count-badge { background: var(--academy-panel-raised); color: var(--academy-text); border-color: var(--academy-line); box-shadow: none; }
+.coach-app :is(.coach-kpi-icon-amber, .coach-attention-icon) { background: #3b3226; color: #f8cb74; }
+.coach-app .coach-attention-alta .coach-attention-icon { background: #472534; color: #ff9aab; }
+.coach-app :is(.coach-path-panel,.coach-player-hero) {
+  border: 1px solid var(--academy-line); border-radius: 14px;
+  background: radial-gradient(ellipse at right bottom, #1d4535, transparent 65%), var(--academy-panel-deep);
+  color: var(--academy-text); box-shadow: none;
+}
+.coach-app .coach-progress-track::-webkit-progress-value { background: var(--academy-green); }
+.coach-app .coach-progress-track::-moz-progress-bar { background: var(--academy-green); }
+.coach-app :is(.coach-list-panel [data-slot='table-header'], .coach-list-panel [data-slot='table-body'] [data-slot='table-row']:nth-child(even)) {
+  background: var(--academy-panel-deep);
+}
+.coach-app .coach-list-panel [data-slot='table-row'] { border-color: var(--academy-line); }
+.coach-app .coach-list-panel [data-slot='table-body'] [data-slot='table-row']:hover { background: var(--academy-green-soft); box-shadow: none; }
+.coach-app .coach-list-panel [data-slot='table-head'] { color: var(--academy-muted); font: 650 .68rem/1.35 var(--academy-mono); }
+.coach-app :is(.coach-create-panel input, .coach-create-panel select, .coach-delete-dialog-field input, .coach-search-field input) {
+  border-color: var(--input); border-radius: 9px; background: var(--academy-panel-deep); color: var(--academy-text);
+}
+.coach-app :is(.coach-primary-action, .coach-create-panel form button, .coach-card-link, .coach-signup-window-action,
+  .coach-filter button.coach-filter-active, .coach-video-variant-tabs button.coach-video-variant-active) {
+  min-height: 42px; border-radius: 9px; background: var(--academy-green); color: #071d13 !important;
+  font: 740 .82rem/1.25 var(--font-sans); text-transform: none; box-shadow: none;
+}
+.coach-app :is(.coach-primary-action, .coach-create-panel form button, .coach-card-link, .coach-signup-window-action):hover:not(:disabled) {
+  background: #78efa0; color: #071d13 !important;
+}
+.coach-app .coach-back-link { color: var(--academy-green) !important; }
+.coach-app .coach-video-frame { border: 1px solid var(--academy-line); border-radius: 10px; box-shadow: none; }
+.coach-app .coach-video-frame::after { display: none; }
+@media (max-width: 679px) {
+  .coach-app .coach-page-header { min-height: 126px; padding: 18px; }
+  .coach-app .coach-kpi-card { min-height: 115px; }
+}
+
+.coach-app :is(.coach-account-management, .coach-pin-receipt dl > div, .coach-assignment-actions button,
+  .coach-video-variant-tabs button:not(.coach-video-variant-active), .coach-demo-badge, .coach-logout-button,
+  .coach-group-controls select, .coach-lesson-audience-control select, .coach-icon-link, .coach-lesson-counts span) {
+  border-color: var(--academy-line); background: var(--academy-panel-deep); color: var(--academy-text);
+}
+.coach-app :is(.coach-status-da_fare, .coach-count-badge, .coach-kpi-label, .coach-card-stats dt, .coach-list-toolbar small) {
+  color: var(--academy-muted);
+}
+.coach-app .coach-status-da_fare { background: var(--academy-panel-raised); }
+.coach-app .coach-status-completata { background: var(--academy-green-soft); color: var(--academy-green); }
+.coach-app .coach-status-in_corso { background: #3b3226; color: #f8cb74; }
+.coach-app .coach-delete-player-button { background: #361e2b; color: #ffc0ca; border-color: #78414d; }
+.coach-app .coach-result-summary-alert { border-color: #78414d; background: #2a1e2a; }
+.coach-app .coach-signup-window-open { border-color: #43885f; }
