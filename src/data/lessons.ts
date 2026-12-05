@@ -262,6 +262,63 @@ export const lessons = [
     demo: false,
   },
   {
+    id: 'progressione-attacco-profondita',
+    titolo: 'Attacca la profondità al momento giusto',
+    macroFase: 'possesso',
+    fase: 'progressione',
+    sistema: '1-3-2-3',
+    descrizioneBreve:
+      'Quando il compagno può giocare in avanti, attacca lo spazio dietro la difesa. Guarda come cambia il movimento se parti da attaccante o da centrocampista.',
+    puntiChiave: [
+      'Guarda se il compagno con la palla può servirti in avanti.',
+      'Da attaccante, scegli il momento per partire alle spalle del difensore.',
+      'Da centrocampista, inserisciti da dietro nello spazio lasciato libero.',
+    ],
+    variantiVideo: [
+      {
+        id: 'attaccante',
+        etichetta: 'Movimento dell’attaccante',
+        percorsoVideo: '/videos/Progressione_attacco_profondità_attacante.mp4',
+      },
+      {
+        id: 'centrocampista',
+        etichetta: 'Inserimento del centrocampista',
+        percorsoVideo: '/videos/Progressione_attacco_profondità_centrocampista.mp4',
+      },
+    ],
+    punti: 60,
+    disponibilita: 'disponibile',
+    concetti: ['Attacco della profondità', 'Tempo di partenza', 'Inserimento'],
+    eligibleBirthYears: allPlayerBirthYears,
+    demo: false,
+  },
+  {
+    id: 'progressione-cambio-corsia-lato-libero',
+    titolo: 'Cambia corsia passando dal centro',
+    macroFase: 'possesso',
+    fase: 'progressione',
+    sistema: '1-3-2-3',
+    descrizioneBreve:
+      'Quando gli avversari chiudono il lato della palla, usa un compagno dentro al campo per raggiungere la corsia opposta.',
+    puntiChiave: [
+      'Prima di ricevere, guarda se il lato opposto è libero.',
+      'Se il passaggio diretto è chiuso, usa un compagno libero al centro.',
+      'Sul lato opposto, resta largo per dare al compagno una soluzione di passaggio.',
+    ],
+    variantiVideo: [
+      {
+        id: 'cambio-lato',
+        etichetta: 'Cambio di corsia con appoggio interno',
+        percorsoVideo: '/videos/Progressione_cambio_corsia.mp4',
+      },
+    ],
+    punti: 60,
+    disponibilita: 'disponibile',
+    concetti: ['Cambio di corsia', 'Appoggio interno', 'Ampiezza'],
+    eligibleBirthYears: allPlayerBirthYears,
+    demo: false,
+  },
+  {
     id: 'demo-progressione-terzo-uomo',
     titolo: 'Avanzare con il terzo uomo',
     macroFase: 'possesso',
@@ -339,6 +396,32 @@ export const lessons = [
     punti: 50,
     disponibilita: 'disponibile',
     concetti: ['Chiusura del centro', 'Orientamento verso la fascia', 'Pressione coordinata'],
+    eligibleBirthYears: allPlayerBirthYears,
+    demo: false,
+  },
+  {
+    id: 'pressione-alta-chiudi-sinistra',
+    titolo: 'Pressione alta: chiudi sul lato sinistro',
+    macroFase: 'non_possesso',
+    fase: 'pressione_alta',
+    sistema: '1-3-2-3',
+    descrizioneBreve:
+      'Segui l’azione sulla fascia sinistra: il giocatore più vicino esce in pressione e i compagni chiudono i passaggi verso il centro.',
+    puntiChiave: [
+      'Prima chiudi il passaggio verso il centro, poi accompagna il gioco verso la fascia.',
+      'Quando la palla esce sulla fascia, il compagno più vicino va in pressione.',
+      'Muoviti insieme a chi pressa e copri il passaggio verso l’interno.',
+    ],
+    variantiVideo: [
+      {
+        id: 'pressione-sinistra',
+        etichetta: 'Pressione alta sulla fascia sinistra',
+        percorsoVideo: '/videos/Non_possesso_pressing_alto_sx_2.mp4',
+      },
+    ],
+    punti: 50,
+    disponibilita: 'disponibile',
+    concetti: ['Pressione alta', 'Chiusura del centro', 'Copertura'],
     eligibleBirthYears: allPlayerBirthYears,
     demo: false,
   },
