@@ -5172,3 +5172,5 @@ body {
 .auth-card { border-color: rgb(21 128 61 / 25%); box-shadow: inset 0 2px 0 rgb(74 222 128 / 80%), 0 24px 70px rgb(16 38 24 / 14%); }
 .app-header { background-color: #eaf3e7; background-image: linear-gradient(90deg, rgb(246 246 235 / 95%), rgb(228 241 227 / 95%)), url('/images/tactical/trama-carta.svg'); box-shadow: inset 0 -2px 0 rgb(34 197 94 / 47%); }
 .journey-hero { border-color: #19804d; box-shadow: inset 0 2px 0 var(--labs-product-accent), 0 14px 26px rgb(0 61 45 / 22%); }
+.auth-submit, .mission-play, .quiz-submit-button, .complete-button:not(.complete-button-done) { background: #166534; color: #fff; }
+.auth-submit:hover:not(:disabled), .mission-play:hover, .quiz-submit-button:hover:not(:disabled), .complete-button:not(.complete-button-done):hover { background: #14532d; }
