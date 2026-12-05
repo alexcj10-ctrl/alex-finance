@@ -5107,3 +5107,9 @@
 .coach-app .coach-delete-player-button { background: #361e2b; color: #ffc0ca; border-color: #78414d; }
 .coach-app .coach-result-summary-alert { border-color: #78414d; background: #2a1e2a; }
 .coach-app .coach-signup-window-open { border-color: #43885f; }
+
+.coach-app .coach-page-header .coach-eyebrow { border: 1px solid #2d6048; border-radius: 6px; background: var(--academy-green-soft); }
+.coach-app .coach-main:focus { outline: none; }
+.coach-app .coach-sidebar { border-style: solid; border-width: 0 1px 0 0; }
+.coach-app .coach-sidebar::after { display: none; }
+.coach-app .coach-page-header h1 { text-transform: none; }
