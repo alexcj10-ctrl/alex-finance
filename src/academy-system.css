@@ -404,3 +404,22 @@ body { background: var(--academy-base); color: var(--academy-text); }
 .coach-app :is(.coach-quiz-preview-list li, .coach-key-points-list li)::marker {
   color: var(--academy-green);
 }
+
+/* Completion, lesson cards and the next trophy keep visible text at every state. */
+.app-frame .complete-button.complete-button-done,
+.app-frame .complete-button.complete-button-done:hover {
+  background: var(--academy-green-soft);
+  color: var(--academy-text);
+  border: 1px solid #43885f;
+  opacity: 1;
+}
+.app-frame :is(.complete-button-done svg, .lesson-progress-completata) {
+  color: var(--academy-green);
+}
+.app-frame .lesson-card-completed { border-color: #43885f; }
+.app-frame :is(.lesson-card-completed .lesson-card-copy strong, .next-trophy-copy > strong) {
+  color: var(--academy-text);
+}
+.app-frame .next-trophy :is(.next-trophy-copy > small, [data-slot='progress-label'], [data-slot='progress-value']) {
+  color: #f8cb74;
+}
