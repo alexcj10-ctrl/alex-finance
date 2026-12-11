@@ -356,3 +356,51 @@ body { background: var(--academy-base); color: var(--academy-text); }
 @media (min-width: 860px) {
   .academy-access-layout .academy-access-intro .auth-tactical-art { inset: auto -6% -12% auto; opacity: .24; }
 }
+
+/* Dark surfaces must not inherit the original light-theme foregrounds. */
+.app-frame .lesson-quiz :is(.lesson-quiz-heading h2, .lesson-quiz-questions legend, .lesson-quiz-result span) {
+  color: var(--academy-text);
+}
+.app-frame .lesson-quiz :is(.lesson-quiz-heading small, .lesson-quiz-heading > span) {
+  color: var(--academy-green);
+}
+.app-frame .lesson-quiz .lesson-quiz-heading > span,
+.app-frame .lesson-quiz-questions legend > span {
+  background: var(--academy-green-soft);
+  color: var(--academy-green);
+}
+.app-frame :is(.lesson-quiz-gate-copy, .lesson-quiz-loading) { color: var(--academy-muted); }
+.app-frame .lesson-quiz-choices input:checked + span {
+  color: var(--academy-text);
+  box-shadow: inset 3px 0 0 var(--academy-green);
+}
+.app-frame .lesson-quiz-choices input:focus-visible + span {
+  outline: 2px solid var(--academy-green);
+  outline-offset: 2px;
+}
+.app-frame .lesson-quiz-result { background: var(--academy-green-soft); color: var(--academy-text); }
+.app-frame .lesson-quiz-result strong { color: var(--academy-green); }
+.app-frame .quiz-feedback-correct { background: var(--academy-green-soft); color: #b6f5c8; }
+.app-frame .quiz-feedback-wrong { background: #391e29; color: #fec4c9; }
+.app-frame .quiz-submit-button:disabled {
+  opacity: 1;
+  background: var(--academy-panel-raised);
+  color: var(--academy-muted);
+  border: 1px solid var(--input);
+}
+
+.app-frame :is(.remember-heading, .remember-card li, .lesson-points strong,
+ .lessons-empty-state strong, .trophy-card h3) { color: var(--academy-text); }
+.app-frame :is(.remember-heading > span, .remember-card li > span) {
+  background: var(--academy-green-soft);
+  color: var(--academy-green);
+}
+.app-frame .lessons-empty-state span { color: var(--academy-muted); }
+
+/* Coach: keep questions, options and teaching points readable on dark cards. */
+.coach-app :is(.coach-quiz-preview-list li, .coach-key-points-list li) {
+  color: var(--academy-text);
+}
+.coach-app :is(.coach-quiz-preview-list li, .coach-key-points-list li)::marker {
+  color: var(--academy-green);
+}
